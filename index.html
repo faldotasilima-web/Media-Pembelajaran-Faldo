@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Learning – Evaluasi Pembelajaran</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>Mobile Learning – Pengembangan Evaluasi Pembelajaran</header>
+
+<nav>
+    <button onclick="showPage('beranda')">Beranda</button>
+    <button onclick="showPage('materi')">Materi</button>
+    <button onclick="showPage('kuis')">Kuis</button>
+</nav>
+
+<!-- ================= BERANDA ================= -->
+<section id="beranda" class="section active">
+    <div class="card">
+        <h2>Selamat Datang</h2>
+        <p>Aplikasi mobile learning ini berisi materi mengenai Pengembangan Evaluasi Pembelajaran
+           serta kuis interaktif untuk menguji pemahaman Anda.</p>
+    </div>
+</section>
+
+<!-- ================= MATERI ================= -->
+<section id="materi" class="section">
+    <div class="card">
+        <h2>Materi: Pengembangan Evaluasi Pembelajaran</h2>
+
+        <h3>1. Pengertian Evaluasi Pembelajaran</h3>
+        <p>Evaluasi pembelajaran adalah proses sistematis untuk mengumpulkan, menganalisis, dan
+           menafsirkan informasi mengenai proses serta hasil belajar siswa. Tujuannya adalah untuk
+           mengetahui tingkat pencapaian kompetensi, memberikan umpan balik, dan memperbaiki proses
+           pembelajaran.</p>
+
+        <p>Evaluasi berbeda dengan pengukuran dan penilaian. Pengukuran bersifat kuantitatif
+           (memberikan angka), penilaian menafsirkan hasil pengukuran, sedangkan evaluasi
+           menghasilkan keputusan berdasarkan keduanya.</p>
+
+        <h3>2. Tujuan Evaluasi Pembelajaran</h3>
+        <ul>
+            <li>Mengetahui pencapaian kompetensi peserta didik.</li>
+            <li>Mengidentifikasi kesulitan belajar siswa.</li>
+            <li>Memberikan umpan balik bagi guru dalam memperbaiki pembelajaran.</li>
+            <li>Menentukan layanan tindak lanjut seperti remedial atau pengayaan.</li>
+            <li>Menilai efektivitas metode, media, dan strategi pembelajaran.</li>
+        </ul>
+
+        <h3>3. Prinsip-Prinsip Evaluasi</h3>
+        <p>Agar evaluasi berkualitas, instrumen harus memenuhi prinsip valid, reliabel, objektif,
+           adil, komprehensif, transparan, dan mendidik. Evaluasi juga harus berorientasi pada
+           kompetensi dan sesuai dengan tujuan pembelajaran.</p>
+
+        <h3>4. Ranah Evaluasi</h3>
+        <p>Evaluasi dilakukan pada tiga ranah utama:</p>
+        <ul>
+            <li><b>Kognitif:</b> mengukur kemampuan berpikir (mengingat hingga mencipta).</li>
+            <li><b>Afektif:</b> mengukur sikap seperti tanggung jawab, minat, dan kedisiplinan.</li>
+            <li><b>Psikomotor:</b> mengukur keterampilan seperti ketepatan, koordinasi, dan gerakan kompleks.</li>
+        </ul>
+
+        <h3>5. Jenis-Jenis Evaluasi</h3>
+        <p>Jenis evaluasi mencakup:</p>
+        <ul>
+            <li><b>Evaluasi Diagnostik</b> – dilakukan sebelum pembelajaran.</li>
+            <li><b>Evaluasi Formatif</b> – dilakukan selama pembelajaran untuk perbaikan.</li>
+            <li><b>Evaluasi Sumatif</b> – dilakukan setelah pembelajaran selesai.</li>
+        </ul>
+
+        <h3>6. Langkah-Langkah Pengembangan Evaluasi</h3>
+        <p>Pengembangan evaluasi dilakukan melalui langkah-langkah berikut:</p>
+        <ol>
+            <li>Menentukan tujuan evaluasi.</li>
+            <li>Menentukan aspek yang dievaluasi (pengetahuan, keterampilan, sikap).</li>
+            <li>Menyusun kisi-kisi penilaian.</li>
+            <li>Mengembangkan instrumen (tes, rubrik, observasi, portofolio).</li>
+            <li>Menguji coba instrumen untuk memastikan kualitas.</li>
+            <li>Melaksanakan penilaian secara sistematis.</li>
+            <li>Mengolah dan menafsirkan hasil evaluasi.</li>
+            <li>Melakukan tindak lanjut seperti remedial atau pengayaan.</li>
+        </ol>
+
+        <h3>7. Evaluasi Berbasis Teknologi</h3>
+        <p>Saat ini evaluasi dapat dilakukan secara digital menggunakan aplikasi seperti Google
+           Forms, Quizizz, Kahoot, dan LMS. Evaluasi digital memberikan keunggulan berupa umpan
+           balik cepat, analisis otomatis, serta lebih interaktif bagi siswa.</p>
+
+        <h3>8. Kesimpulan</h3>
+        <p>Pengembangan evaluasi pembelajaran berperan penting dalam meningkatkan kualitas proses dan
+           hasil belajar. Dengan instrumen yang valid dan sesuai prinsip evaluasi, guru dapat
+           memperoleh informasi akurat untuk meningkatkan mutu pembelajaran dan membantu siswa
+           mencapai kompetensi secara optimal.</p>
+    </div>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section id="kuis" class="section">
+    <div class="card">
+        <h2>Kuis Evaluasi Pembelajaran</h2>
+        <button class="btn" onclick="openQuiz()">Mulai Kuis</button>
+    </div>
+</section>
+
+<!-- ================= MODAL KUIS ================= -->
+<div id="quizModal" class="modal">
+    <div class="modal-content">
+        <h3>Kuis Singkat</h3>
+
+        <p>1. Evaluasi pembelajaran dilakukan untuk…</p>
+        <label><input type="radio" name="q1"> Mengetahui pencapaian kompetensi siswa</label><br>
+        <label><input type="radio" name="q1"> Menghabiskan waktu pembelajaran</label>
+
+        <br><br>
+
+        <p>2. Berikut ini termasuk instrumen penilaian, kecuali…</p>
+        <label><input type="radio" name="q2"> Observasi</label><br>
+        <label><input type="radio" name="q2"> Portofolio</label><br>
+        <label><input type="radio" name="q2"> Musik latar</label>
+
+        <br><br>
+
+        <button class="btn" onclick="closeQuiz()">Selesai</button>
+    </div>
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+function showPage(page) {
+    document.querySelectorAll(".section").forEach(sec =>
+        sec.classList.remove("active")
+    );
+    document.getElementById(page).classList.add("active");
+
+    if (page === "materi") {
+        window.scrollTo(0, 0);
+    }
+}
+
+function openQuiz() {
+    document.getElementById("quizModal").style.display = "flex";
+}
+
+function closeQuiz() {
+    document.getElementById("quizModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
